@@ -1,0 +1,124 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"The Cubic Company"
+		]
+	},
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"min_engine_version": [
+			1,
+			21,
+			130
+		],
+		"uuid": "d1d99eac-c87c-4438-9d4c-3ce6f5282665",
+		"version": [
+			1,
+			0,
+			7
+		]
+	},
+	"subpacks": [
+		{
+			"folder_name": "height_0",
+			"memory_tier": 0,
+			"name": "Fire height 0"
+		},
+		{
+			"folder_name": "height_1",
+			"memory_tier": 0,
+			"name": "Fire height 1"
+		},
+		{
+			"folder_name": "height_2",
+			"memory_tier": 0,
+			"name": "Fire height 2"
+		},
+		{
+			"folder_name": "height_3",
+			"memory_tier": 0,
+			"name": "Fire height 3"
+		},
+		{
+			"folder_name": "height_4",
+			"memory_tier": 0,
+			"name": "Fire height 4"
+		},
+		{
+			"folder_name": "height_5",
+			"memory_tier": 0,
+			"name": "Fire height 5"
+		},
+		{
+			"folder_name": "height_6",
+			"memory_tier": 0,
+			"name": "Fire height 6"
+		},
+		{
+			"folder_name": "height_7",
+			"memory_tier": 0,
+			"name": "Fire height 7"
+		},
+		{
+			"folder_name": "height_8",
+			"memory_tier": 0,
+			"name": "Fire height 8"
+		},
+		{
+			"folder_name": "height_9",
+			"memory_tier": 0,
+			"name": "Fire height 9"
+		},
+		{
+			"folder_name": "height_10",
+			"memory_tier": 0,
+			"name": "Fire height 10"
+		},
+		{
+			"folder_name": "height_11",
+			"memory_tier": 0,
+			"name": "Fire height 11"
+		},
+		{
+			"folder_name": "height_12",
+			"memory_tier": 0,
+			"name": "Fire height 12"
+		},
+		{
+			"folder_name": "height_13",
+			"memory_tier": 0,
+			"name": "Fire height 13"
+		},
+		{
+			"folder_name": "height_14",
+			"memory_tier": 0,
+			"name": "Fire height 14"
+		},
+		{
+			"folder_name": "height_15",
+			"memory_tier": 0,
+			"name": "Fire height 15"
+		},
+		{
+			"folder_name": "default",
+			"memory_tier": 0,
+			"name": "Default"
+		}
+	],
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "6dbcb1f5-2458-4791-9de9-4777779a3eea",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"capabilities": [
+		"pbr"
+	]
+}

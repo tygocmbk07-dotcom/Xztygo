@@ -1,0 +1,11 @@
+{
+    "namespace": "chest",
+    "small_chest_panel/root_panel": {
+        "$fcql_is_container_screen": true,
+        "modifications": []
+    },
+    "large_chest_panel/root_panel": {
+        "$fcql_is_container_screen": true,
+        "modifications": []
+    }
+}

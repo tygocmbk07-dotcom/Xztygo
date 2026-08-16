@@ -1,0 +1,29 @@
+{
+    "namespace": "crafting",
+    "crafting_arrow": {
+        "controls": []
+    },
+    "crafting_arrow_large": {
+        "controls": []
+    },
+    "no_coalesce_container_slot_button": {
+        "$is_output|default": false,
+        "modifications": [
+            {
+                "array_name": "button_mappings",
+                "operation": "insert_front",
+                "value": [
+                    {
+                        "ignored": "$is_output",
+                        "from_button_id": "button.menu_select",
+                        "to_button_id": "$button_auto_place",
+                        "mapping_type": "double_pressed"
+                    }
+                ]
+            }
+        ]
+    },
+    "output_no_coalesce_container_slot_button": {
+        "$is_output": true
+    }
+}

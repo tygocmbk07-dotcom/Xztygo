@@ -1,0 +1,10 @@
+{
+    "half_screen": {
+        "$fcql_is_container_screen": true,
+        "$is_inventory_half_screen|default": false,
+        "modifications": []
+    },
+    "panel/inventory": {
+        "$is_inventory_half_screen": true
+    }
+}
